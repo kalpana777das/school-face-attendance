@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Android
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Attendance data (keep empty structure)
+attendance_server/data/attendance/*
+!attendance_server/data/attendance/.gitkeep
